@@ -1,0 +1,82 @@
+title: Your Name # Set this to your name for the site header.
+color_scheme: light # Optional: light or dark.
+
+# GitHub Pages supplies the repository path for each portfolio.
+description: ACD-E26 Portfolio
+remote_theme: just-the-docs/just-the-docs
+search_enabled: true
+search:
+  previews: 0
+mermaid:
+  version: "12.4.1"
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-github-metadata
+  - jekyll-optional-front-matter
+  - jekyll-relative-links
+
+# Students can replace each README with plain Markdown from their assignment.
+include:
+  - A1/README.md
+  - A2/README.md
+  - A3/README.md
+  - A4/README.md
+readme_index:
+  enabled: false
+
+defaults:
+  - scope: {path: "", type: pages}
+    values: {layout: default, nav_exclude: true}
+  - scope: {path: A1/BRIEF.md}
+    values:
+      title: Assignment Brief
+      parent: "A1: Parametric RGB Composition and 3D Surfaces"
+      nav_order: 1
+      nav_exclude: false
+  - scope: {path: A1/README.md}
+    values:
+      title: Project Documentation
+      parent: "A1: Parametric RGB Composition and 3D Surfaces"
+      nav_order: 2
+      nav_exclude: false
+      permalink: /A1/README.html
+  - scope: {path: A2/BRIEF.md}
+    values:
+      title: Assignment Brief
+      parent: "A2: Exploring Fractals through Recursive Geometric Patterns"
+      nav_order: 1
+      nav_exclude: false
+  - scope: {path: A2/README.md}
+    values:
+      title: Project Documentation
+      parent: "A2: Exploring Fractals through Recursive Geometric Patterns"
+      nav_order: 2
+      nav_exclude: false
+      permalink: /A2/README.html
+  - scope: {path: A3/BRIEF.md}
+    values:
+      title: Assignment Brief
+      parent: "A3: Adaptive Surface Panelization"
+      nav_order: 1
+      nav_exclude: false
+  - scope: {path: A3/README.md}
+    values:
+      title: Project Documentation
+      parent: "A3: Adaptive Surface Panelization"
+      nav_order: 2
+      nav_exclude: false
+      permalink: /A3/README.html
+  - scope: {path: A4/BRIEF.md}
+    values:
+      title: Assignment Brief
+      parent: "A4: Parametric Structural Canopy"
+      nav_order: 1
+      nav_exclude: false
+  - scope: {path: A4/README.md}
+    values:
+      title: Project Documentation
+      parent: "A4: Parametric Structural Canopy"
+      nav_order: 2
+      nav_exclude: false
+      permalink: /A4/README.html
